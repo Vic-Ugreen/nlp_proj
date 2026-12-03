@@ -1,0 +1,11 @@
+porovnanie,metrika,priemerný Δ,95 % CI od,95 % CI do,P(Δ > 0)
+"Navrhované riešenie (ensemble) − LR (oficiálny baseline, title)",S podúloha 1,0.279592,0.202293,0.354702,1.000000
+"Navrhované riešenie (ensemble) − LR (oficiálny baseline, title)",S podúloha 2,0.266133,0.229512,0.302454,1.000000
+"Navrhované riešenie (ensemble) − LinearSVC (etapa 1, title)",S podúloha 1,0.121340,0.078744,0.169462,1.000000
+"Navrhované riešenie (ensemble) − LinearSVC (etapa 1, title)",S podúloha 2,0.063979,0.036645,0.089450,1.000000
+Navrhované riešenie (ensemble) − LinearSVC (title+text),S podúloha 1,0.055001,0.018964,0.096216,0.999000
+Navrhované riešenie (ensemble) − LinearSVC (title+text),S podúloha 2,0.033000,0.007679,0.059907,0.992000
+Navrhované riešenie (ensemble) − Transformer title-only (argmax),S podúloha 1,0.122951,0.072685,0.173519,1.000000
+Navrhované riešenie (ensemble) − Transformer title-only (argmax),S podúloha 2,0.122971,0.094046,0.152364,1.000000
+"Navrhované riešenie (ensemble) − Transformer title+text (argmax, ensemble)",S podúloha 1,0.019410,-0.011437,0.053898,0.893000
+"Navrhované riešenie (ensemble) − Transformer title+text (argmax, ensemble)",S podúloha 2,-0.006027,-0.026578,0.014499,0.297000

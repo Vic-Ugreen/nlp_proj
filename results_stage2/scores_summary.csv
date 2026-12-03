@@ -1,0 +1,8 @@
+,valid,valid,test,test
+,S podúloha 1,S podúloha 2,S podúloha 1,S podúloha 2
+"LR (oficiálny baseline, title)",0.497948,0.182985,0.483861,0.129446
+"LinearSVC (etapa 1, title)",0.677633,0.408885,0.674219,0.374524
+LinearSVC (title+text),0.740428,0.431115,0.708699,0.392818
+Transformer title-only (argmax),0.666801,0.350028,0.634658,0.334945
+"Transformer title+text (argmax, ensemble)",0.775159,0.474602,0.749113,0.446452
+Navrhované riešenie (ensemble),0.793562,0.466336,0.782302,0.456718

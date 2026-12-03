@@ -1,0 +1,7 @@
+,S podúloha 1: seed priemer,S podúloha 1: seed std,S podúloha 1: ensemble,S podúloha 2: seed priemer,S podúloha 2: seed std,S podúloha 2: ensemble
+transformer (argmax),0.743333,0.020987,0.749113,0.432369,0.013521,0.446452
++ logit adjustment,0.743333,0.020987,0.749113,0.432369,0.013521,0.446452
++ kNN retrieval,0.743333,0.020987,0.749113,0.432369,0.013521,0.446452
++ lexikálny expert (SVC),0.750756,0.008947,0.743893,0.443926,0.005165,0.447217
++ gazetteer,0.750756,0.008947,0.743893,0.452039,0.004513,0.453228
++ hierarchické dekódovanie,0.773618,0.017302,0.782302,0.448454,0.006045,0.456718

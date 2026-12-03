@@ -1,0 +1,7 @@
+,"konzistentné (hazard-category, hazard) [%]","konzistentné (product-category, product) [%]",rôznych predikovaných hazard,rôznych predikovaných product
+"LR (oficiálny baseline, title)",88.766,62.287,30.000,75.000
+"LinearSVC (etapa 1, title)",90.371,80.542,81.000,327.000
+LinearSVC (title+text),97.192,80.742,79.000,301.000
+Transformer title-only (argmax),91.775,83.551,79.000,327.000
+"Transformer title+text (argmax, ensemble)",98.796,89.368,81.000,335.000
+Navrhované riešenie (ensemble),100.000,100.000,85.000,328.000

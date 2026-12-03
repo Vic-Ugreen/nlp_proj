@@ -1,0 +1,7 @@
+,S podúloha 1: seed priemer,S podúloha 1: seed std,S podúloha 1: ensemble,S podúloha 2: seed priemer,S podúloha 2: seed std,S podúloha 2: ensemble
+finálne riešenie (všetko),0.793905,0.003546,0.793562,0.475676,0.010549,0.466336
+bez logit adjustment,0.793905,0.003546,0.793562,0.475676,0.010549,0.466336
+bez kNN,0.793905,0.003546,0.793562,0.475676,0.010549,0.466336
+bez lexikálneho experta,0.771276,0.016917,0.792741,0.467096,0.003075,0.481094
+bez gazetteera,0.790733,0.009887,0.793562,0.471276,0.010311,0.468594
+bez hierarchického dekódovania,0.775381,0.001801,0.773933,0.475183,0.005013,0.471255

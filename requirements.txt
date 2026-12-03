@@ -1,0 +1,19 @@
+# Python 3.12 (tested with 3.12.14, Windows 11)
+# Install: pip install -r requirements.txt
+# Covers LinearSVC_Food_Hazard_Baseline.ipynb, ModernBERT_MultiTask_Fusion_Food_Hazard.ipynb
+# and the official LR baseline, not the organizers' BERT and CICLe notebooks.
+
+# PyTorch build with CUDA 12.6; where no such build exists, pip uses the standard one from PyPI
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+numpy==2.5.2
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.14.0
+transformers==5.20.1
+
+# Running the notebooks (VS Code or nbconvert); for the browser also: pip install jupyterlab
+ipython==9.17.1
+ipykernel==7.4.0
+nbconvert==7.17.2

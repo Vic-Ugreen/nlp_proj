@@ -1,0 +1,11 @@
+,"LR (oficiálny baseline, title)","LinearSVC (etapa 1, title)",LinearSVC (title+text),Transformer title-only (argmax),"Transformer title+text (argmax, ensemble)",Navrhované riešenie (ensemble)
+hazard-category (macro-F1),0.515304,0.663428,0.791401,0.671867,0.802080,0.811751
+hazard-category (micro-F1),0.807080,0.835398,0.939823,0.838938,0.945133,0.938053
+product-category (macro-F1),0.465369,0.645524,0.640912,0.600102,0.760408,0.783661
+product-category (micro-F1),0.649558,0.739823,0.746903,0.732743,0.794690,0.805310
+hazard (macro-F1),0.199358,0.475360,0.579255,0.408892,0.634647,0.610847
+hazard (micro-F1),0.582301,0.658407,0.838938,0.640708,0.861947,0.840708
+product (macro-F1),0.121916,0.281047,0.256556,0.242598,0.288045,0.291510
+product (micro-F1),0.313274,0.488496,0.467257,0.440708,0.506195,0.515044
+S podúloha 1,0.497948,0.677633,0.740428,0.666801,0.775159,0.793562
+S podúloha 2,0.182985,0.408885,0.431115,0.350028,0.474602,0.466336

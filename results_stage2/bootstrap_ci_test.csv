@@ -1,0 +1,13 @@
+systém,metrika,S,95 % CI od,95 % CI do
+"LR (oficiálny baseline, title)",S podúloha 1,0.483861,0.451247,0.558381
+"LR (oficiálny baseline, title)",S podúloha 2,0.129446,0.136325,0.165713
+"LinearSVC (etapa 1, title)",S podúloha 1,0.674219,0.624213,0.745166
+"LinearSVC (etapa 1, title)",S podúloha 2,0.374524,0.348580,0.406642
+LinearSVC (title+text),S podúloha 1,0.708699,0.659249,0.783423
+LinearSVC (title+text),S podúloha 2,0.392818,0.379771,0.433983
+Transformer title-only (argmax),S podúloha 1,0.634658,0.586169,0.694274
+Transformer title-only (argmax),S podúloha 2,0.334945,0.313202,0.368868
+"Transformer title+text (argmax, ensemble)",S podúloha 1,0.749113,0.704343,0.827315
+"Transformer title+text (argmax, ensemble)",S podúloha 2,0.446452,0.436296,0.491302
+Navrhované riešenie (ensemble),S podúloha 1,0.782302,0.727966,0.847238
+Navrhované riešenie (ensemble),S podúloha 2,0.456718,0.441849,0.498236

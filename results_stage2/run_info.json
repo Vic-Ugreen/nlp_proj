@@ -1,0 +1,140 @@
+{
+  "data_sha256": {
+    "test": "3dd8102b0031cd272dbead22efc60a868c985cf32c3ea68379402de9d38c1e77",
+    "train": "e1309f1d6d68b9047fa096de95403c6998df5af5c976b79d73b219cefddfb81a",
+    "valid": "80dc04c1d9b0024d2f31e496b524e0f787c9385b0817c028e02f3370d9b1ab18"
+  },
+  "environment": {
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.2",
+    "pandas": "3.0.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1",
+    "seed": 2024,
+    "smoke": false,
+    "torch": "2.14.0+cu126",
+    "transformers": "5.20.1"
+  },
+  "final_fusion_cfg": {
+    "T_lex": 0.05,
+    "g_text": 0.0,
+    "g_title": 1.0,
+    "joint": true,
+    "lam_knn": 0.0,
+    "mu_lex": 0.4,
+    "tau_cat": 0.0,
+    "tau_fine": 0.0,
+    "w_cat": 1.0
+  },
+  "knn": {
+    "T": 0.05,
+    "k": 10
+  },
+  "n_boot": 1000,
+  "stage_cfgs": {
+    "+ gazetteer": {
+      "T_lex": 0.05,
+      "g_text": 0.0,
+      "g_title": 1.0,
+      "joint": false,
+      "lam_knn": 0.0,
+      "mu_lex": 0.4,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    },
+    "+ hierarchické dekódovanie": {
+      "T_lex": 0.05,
+      "g_text": 0.0,
+      "g_title": 1.0,
+      "joint": true,
+      "lam_knn": 0.0,
+      "mu_lex": 0.4,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    },
+    "+ kNN retrieval": {
+      "T_lex": 0.1,
+      "g_text": 0.0,
+      "g_title": 0.0,
+      "joint": false,
+      "lam_knn": 0.0,
+      "mu_lex": 0.0,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    },
+    "+ lexikálny expert (SVC)": {
+      "T_lex": 0.05,
+      "g_text": 0.0,
+      "g_title": 0.0,
+      "joint": false,
+      "lam_knn": 0.0,
+      "mu_lex": 0.4,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    },
+    "+ logit adjustment": {
+      "T_lex": 0.1,
+      "g_text": 0.0,
+      "g_title": 0.0,
+      "joint": false,
+      "lam_knn": 0.0,
+      "mu_lex": 0.0,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    },
+    "transformer (argmax)": {
+      "T_lex": 0.1,
+      "g_text": 0.0,
+      "g_title": 0.0,
+      "joint": false,
+      "lam_knn": 0.0,
+      "mu_lex": 0.0,
+      "tau_cat": 0.0,
+      "tau_fine": 0.0,
+      "w_cat": 1.0
+    }
+  },
+  "train_minutes": {
+    "s2024": 18.03,
+    "s2025": 18.26,
+    "s2026": 18.28
+  },
+  "transformer_cfg": {
+    "batch_size": 8,
+    "dropout": 0.1,
+    "epochs": 6,
+    "grad_accum": 2,
+    "input": "title_text",
+    "lr_encoder": 5e-05,
+    "lr_heads": 0.001,
+    "max_len": 512,
+    "model_name": "answerdotai/ModernBERT-base",
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01
+  },
+  "transformer_cfg_title_only": {
+    "batch_size": 8,
+    "dropout": 0.1,
+    "epochs": 6,
+    "grad_accum": 2,
+    "input": "title",
+    "lr_encoder": 5e-05,
+    "lr_heads": 0.001,
+    "max_len": 128,
+    "model_name": "answerdotai/ModernBERT-base",
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01
+  },
+  "transformer_seeds": [
+    2024,
+    2025,
+    2026
+  ]
+}
